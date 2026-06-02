@@ -1,0 +1,6 @@
+{
+  "name": "AR Parfume Ad Storyboard",
+  "description": "Interactive ad campaign director and storyboard animator for A.R Parfume, featuring customizable scenes, audio voiceover, visual FX, and AI storyboard generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
